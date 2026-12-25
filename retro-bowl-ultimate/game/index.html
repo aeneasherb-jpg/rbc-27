@@ -11,7 +11,7 @@
 <script src="js/p17b5f8e2804b84a77ee34324d6421610e6d2088d14fb9a8fbf70e0926c6b9d2e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
 
 
-<head>
+<head><link rel="manifest" href="../../manifest.json">
     <!-- Splash art and font are fetched first, so the splash appears whole. -->
     <link rel="preload" href="taz-network.png" as="image">
     <link rel="preload" href="icons/menu-logo.png" as="image">
@@ -976,7 +976,13 @@ if(mobile){
 
 
 <script>window.RBC27SupportReady = Promise.resolve();</script>
-</body>
+</body<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('../../sw.js');
+    });
+  }
+</script>
 
 <!-- Custom PostBody code is injected here -->
 
