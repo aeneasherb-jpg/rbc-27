@@ -5,3 +5,11 @@
   "orientation": "landscape",
   "background_color": "#000000",
   "theme_color": "#000000"
+ "icons": [
+    {
+      "src": "./retro-bowl-ultimate/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
